@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1832537323",
+    "project_id": "supermarkit-57766",
+    "storage_bucket": "supermarkit-57766.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1832537323:android:d3f7c602ce6529d66ac2ae",
+        "android_client_info": {
+          "package_name": "com.example.supermarkit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsOMLmcXS8OtZVb2n1VR8Z8XMMj6_xHEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
